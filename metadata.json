@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Grooves",
+  "description": "A web app combining a neon-themed Snake game with a background music player playing AI-generated demo tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
